@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hess's Law Explained</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background:#f4f7fb;
+        color:#333;
+        line-height:1.6;
+    }
+
+    header{
+        background:linear-gradient(135deg,#2563eb,#1e40af);
+        color:white;
+        text-align:center;
+        padding:60px 20px;
+    }
+
+    header h1{
+        font-size:3rem;
+        margin-bottom:10px;
+    }
+
+    header p{
+        font-size:1.2rem;
+        max-width:700px;
+        margin:auto;
+    }
+
+    .container{
+        width:90%;
+        max-width:1100px;
+        margin:auto;
+        padding:40px 0;
+    }
+
+    .card{
+        background:white;
+        padding:30px;
+        margin-bottom:25px;
+        border-radius:15px;
+        box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    h2{
+        color:#1e40af;
+        margin-bottom:15px;
+    }
+
+    .formula{
+        background:#eef4ff;
+        border-left:5px solid #2563eb;
+        padding:15px;
+        margin:15px 0;
+        font-family: "Courier New", monospace;
+        font-size:1.1rem;
+    }
+
+    .example{
+        background:#f8fafc;
+        border:1px solid #dbeafe;
+        padding:20px;
+        border-radius:10px;
+        margin-top:15px;
+    }
+
+    .step{
+        margin:10px 0;
+        padding-left:15px;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:15px;
+    }
+
+    th, td{
+        border:1px solid #ccc;
+        padding:12px;
+        text-align:left;
+    }
+
+    th{
+        background:#2563eb;
+        color:white;
+    }
+
+    footer{
+        text-align:center;
+        background:#1e3a8a;
+        color:white;
+        padding:20px;
+        margin-top:30px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hess's Law</h1>
+    <p>Learn how to calculate enthalpy changes using known chemical reactions.</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>What is Hess's Law?</h2>
+
+        <p>
+            Hess's Law states that the total enthalpy change (ΔH) of a chemical
+            reaction is the same regardless of the pathway taken from reactants
+            to products.
+        </p>
+
+        <div class="formula">
+            ΔHoverall = ΔH₁ + ΔH₂ + ΔH₃ + ...
+        </div>
+
+        <p>
+            Because enthalpy is a state function, only the initial and final
+            states matter—not the route taken.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Key Rules</h2>
+
+        <table>
+            <tr>
+                <th>Action</th>
+                <th>Effect on ΔH</th>
+            </tr>
+            <tr>
+                <td>Reverse an equation</td>
+                <td>Change the sign of ΔH</td>
+            </tr>
+            <tr>
+                <td>Multiply an equation by n</td>
+                <td>Multiply ΔH by n</td>
+            </tr>
+            <tr>
+                <td>Add equations together</td>
+                <td>Add ΔH values together</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Example 1: Finding the Enthalpy of Formation of CO</h2>
+
+        <p>Find ΔH for:</p>
+
+        <div class="formula">
+            C(s) + 1/2 O₂(g) → CO(g)
+        </div>
+
+        <p>Given:</p>
+
+        <div class="example">
+            <p>
+                (1) C(s) + O₂(g) → CO₂(g)
+                &nbsp;&nbsp; ΔH = -393.5 kJ
+            </p>
+
+            <p>
+                (2) CO(g) + 1/2 O₂(g) → CO₂(g)
+                &nbsp;&nbsp; ΔH = -283.0 kJ
+            </p>
+        </div>
+
+        <h3 style="margin-top:15px;">Step 1: Reverse Equation (2)</h3>
+
+        <div class="formula">
+            CO₂(g) → CO(g) + 1/2 O₂(g)
+            <br>
+            ΔH = +283.0 kJ
+        </div>
+
+        <h3>Step 2: Add Equations</h3>
+
+        <div class="formula">
+            C + O₂ → CO₂
+            <br>
+            CO₂ → CO + 1/2 O₂
+            <hr>
+            C + 1/2 O₂ → CO
+        </div>
+
+        <h3>Step 3: Add Enthalpies</h3>
+
+        <div class="formula">
+            ΔH = -393.5 + 283.0
+            <br><br>
+            ΔH = -110.5 kJ/mol
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Example 2: Combustion of Methane</h2>
+
+        <p>Find ΔH for:</p>
+
+        <div class="formula">
+            CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)
+        </div>
+
+        <p>Using standard enthalpies of formation:</p>
+
+        <table>
+            <tr>
+                <th>Substance</th>
+                <th>ΔHf° (kJ/mol)</th>
+            </tr>
+            <tr>
+                <td>CH₄(g)</td>
+                <td>-74.8</td>
+            </tr>
+            <tr>
+                <td>CO₂(g)</td>
+                <td>-393.5</td>
+            </tr>
+            <tr>
+                <td>H₂O(l)</td>
+                <td>-285.8</td>
+            </tr>
+            <tr>
+                <td>O₂(g)</td>
+                <td>0</td>
+            </tr>
+        </table>
+
+        <div class="formula">
+            ΔHreaction =
+            ΣΔHf(products) − ΣΔHf(reactants)
+        </div>
+
+        <div class="formula">
+            ΔH =
+            [(-393.5) + 2(-285.8)]
+            − [(-74.8)]
+        </div>
+
+        <div class="formula">
+            ΔH = -890.3 kJ/mol
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Why Hess's Law Matters</h2>
+
+        <ul style="margin-left:20px;">
+            <li>Determines enthalpy changes that are difficult to measure directly.</li>
+            <li>Used in AP Chemistry and college chemistry.</li>
+            <li>Helps analyze energy released or absorbed during reactions.</li>
+            <li>Supports calculations involving formation, combustion, and bond energies.</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>Educational Chemistry Resource • Hess's Law Tutorial</p>
+</footer>
+
+</body>
+</html>
